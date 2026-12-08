@@ -12,7 +12,7 @@ This page describes what the bot stores, for how long, and how to have it delete
 ## What is stored in the database
 
 - **Discord ids**: server ids, channel ids, role ids, and the ids of users who set something up or linked an account.
-- **Server settings**: reminder channel, reminder times, manager role and notification switches chosen by server admins.
+- **Server settings**: reminder channel, reminder times, manager role, notification switches, pause, quiet hours, server timezone and post length chosen by server admins.
 - **Linked accounts** (only if you run `/account link`): your Discord id, your FACEIT player id, your Steam64 id (taken from your FACEIT profile for Leetify lookups), and your DM-reminder setting.
 - **Tracked teams and matches**: FACEIT team, competition and match ids, with schedule state (time, status) used for reminders. A finished match keeps its score until 48 hours after it finishes, then it is deleted.
 
@@ -53,4 +53,4 @@ Discord requires users to be at least 13. The bot is not aimed at children.
 This policy may change. The date of the last change is shown below.
 
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-08_
