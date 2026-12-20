@@ -38,7 +38,7 @@ The bot writes operational logs (errors, command usage by id, request counts). W
 
 - `/account unlink` removes your FACEIT link, your DM settings and your id from anything you created.
 - When the bot is removed from a server, that server's data is deleted. If it was removed while the bot was offline, the data is deleted after a grace period of 7 days.
-- Server admins can stop tracking a team or following a player at any time, which deletes its stored ids.
+- Server members can stop tracking a team or following a player at any time, which deletes its stored ids. A followed player who is not in that server can ask the operator to be removed.
 - For anything else, contact the operator and the data will be deleted on request.
 
 ## Third parties
