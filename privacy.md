@@ -5,18 +5,17 @@ permalink: /privacy
 
 # LeagueIQ Privacy Policy
 
-LeagueIQ is a free Discord bot for FACEIT CS2 league play. It is run by an individual (the "operator"), not a company. Contact: the address in the bot's `/about` (`CONTACT_EMAIL`) or the support server linked there.
+LeagueIQ is a free Discord bot for FACEIT CS2 league play. It is run by an individual (the "operator"), not a company. Contact: the address at the top of the published page and in the bot's `/about`, or the support server linked there.
 
 This page describes what the bot stores, for how long, and how to have it deleted.
 
 ## What is stored in the database
 
 - **Discord ids**: server ids, channel ids, role ids, and the ids of users who set something up or linked an account.
-- **Server settings**: reminder channel, reminder times, manager role, notification switches, pause, quiet hours, server timezone and post length chosen by server admins.
+- **Server settings**: reminder channel, an optional channel per tracked team, reminder times, manager role, notification switches, pause, server timezone and post length chosen by server admins.
 - **Linked accounts** (only if you run `/account link`): your Discord id, your FACEIT player id, your Steam64 id (taken from your FACEIT profile for Leetify lookups), and your DM-reminder setting.
-- **Tracked teams and matches**: FACEIT team, competition and match ids, with schedule state (time, status) used for reminders. A finished match keeps its score until 48 hours after it finishes, then it is deleted. For the roll call on a match-day post (Playing, Can't play or Maybe buttons), your Discord id and your answer are kept with the match and dropped when the match ends; `/account unlink` removes your answers at once. Only a Discord user whose linked FACEIT account is on the team's roster can answer: the bot compares your linked FACEIT id with the roster it reads from FACEIT, and does not store the roster. The match-day post itself may still show your mention until Discord removes it with the post. The rest of the match-day state is Discord message, channel, thread and event ids, times and reminder times, never names or stats.
-- **VOD links**: a link a server manager adds to a match with the `/match` button. It is deleted with the match, about 2 days after it ends.
-- **Followed players** (only if a manager runs `/follow add`): the FACEIT player id of each followed player, who added it, and counters (the finish time of the newest handled match, last check, posts today). No nickname or stats are kept; the bot posts a match result in the server's channel when a followed player finishes a league or championship match. Players are not asked: server managers choose who to follow, and untracking deletes the row.
+- **Tracked teams and matches**: FACEIT team, competition and match ids, with schedule state (time, status) used for reminders. A finished match keeps its score until 48 hours after it finishes, then it is deleted. For the roll call on a match-day post or a reschedule notice (Playing, Can't play or Maybe buttons), your Discord id and your answer are kept with the match and dropped when the match ends; `/account unlink` removes your answers at once. Only a Discord user whose linked FACEIT account is on the team's roster can answer: the bot compares your linked FACEIT id with the roster it reads from FACEIT, and does not store the roster. The match-day post itself may still show your mention until Discord removes it with the post. The rest of the match-day state is Discord message, channel, thread and event ids, times and reminder times, never names or stats.
+- **Followed players** (only if a server member adds one with `/follow`): the FACEIT player id of each followed player, who added it, and two times the bot needs to avoid posting a match twice (when the player's newest handled pug ended, and when the player was last checked). No nickname or stats are kept. The bot posts in the server's channel when a followed player's pug or matchmaking match ends (result, score, match link, a short scoreboard with each player's FACEIT level and elo, and how much elo the followed player won or lost; the elo is read live and held in memory for at most 15 minutes, never saved). Any member of the server can choose the channel for these posts. Players are not asked: server members choose who to follow (within the limit the server's managers set), the `/follow` card shows which member added each player, and removing a player deletes the row.
 
 The database does **not** keep FACEIT nicknames, team names, player statistics or match history.
 
@@ -55,4 +54,4 @@ Discord requires users to be at least 13. The bot is not aimed at children.
 This policy may change. The date of the last change is shown below.
 
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-20_

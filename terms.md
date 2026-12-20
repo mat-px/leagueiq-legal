@@ -13,7 +13,7 @@ By adding or using LeagueIQ you agree to these terms.
 4. **Access.** The operator may limit or block users or servers that abuse the bot, and may remove data to comply with a data provider's rules.
 5. **Privacy.** See the Privacy Policy for what is stored and how to delete it.
 6. **Changes.** These terms may change. Continued use after a change means you accept it.
-7. **Contact.** Use the contact address or support server shown in `/about`.
+7. **Contact.** Use the contact address at the top of the published page or in `/about`, or the support server shown there.
 
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-20_
