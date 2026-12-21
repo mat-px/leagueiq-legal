@@ -25,6 +25,8 @@ The database does **not** keep FACEIT nicknames, team names, player statistics o
 
 - **FACEIT names and stats** (player and team names, statistics, match details) are fetched live and held in memory for at most 15 minutes. They are lost when the bot restarts.
 - **Leetify data** is held in memory for at most 8 hours and is never stored on disk or in the database.
+- **Steam data** (only public Steam profile data, read through the Steam Web API: profile name, avatar, whether the profile is public, account creation date, CS2 hours, VAC, game, community and trade bans) is fetched live only when a server member looks up a player, and held in memory for at most 15 minutes. It is never stored on disk or in the database. A private Steam profile shows as Private: the bot never asks for a Steam login or for anything a profile hides.
+- **Ban check**: every 6 hours the bot checks the members of a server's tracked teams and its followed players for a new FACEIT ban, and posts a new ban once in the server's results channel. No Steam data is read for it. Server managers can switch these posts off in `/notify settings`. Nothing from the check is stored.
 
 ## Logs
 
@@ -45,7 +47,7 @@ The bot writes operational logs (errors, command usage by id, request counts). W
 
 ## Third parties
 
-The bot uses the FACEIT Data API and the Leetify API to show data, and runs on Discord. It does not sell or share data, show ads or profile users. Those services have their own privacy policies.
+The bot uses the FACEIT Data API, the Leetify API and the Steam Web API to show data, and runs on Discord. It does not sell or share data, show ads or profile users. Those services have their own privacy policies.
 
 ## Children
 
@@ -56,4 +58,4 @@ Discord requires users to be at least 13. The bot is not aimed at children.
 This policy may change. The date of the last change is shown below.
 
 
-_Last updated: 2026-12-20_
+_Last updated: 2026-12-21_

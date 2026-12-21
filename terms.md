@@ -16,4 +16,4 @@ By adding or using LeagueIQ you agree to these terms.
 7. **Contact.** Use the contact address at the top of the published page or in `/about`, or the support server shown there.
 
 
-_Last updated: 2026-12-20_
+_Last updated: 2026-12-21_
